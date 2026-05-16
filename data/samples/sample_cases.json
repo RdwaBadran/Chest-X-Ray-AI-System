@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sample_001",
+    "findings": "bilateral lower lobe consolidation air bronchograms pneumonia no pleural effusion normal heart",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Fever, cough, dyspnea\n\n**FINDINGS:**\n- **Lungs:** Bilateral lower lobe consolidation with air bronchograms. No pleural effusion.\n- **Heart:** Normal cardiac silhouette.\n- **Pleura:** No pneumothorax.\n\n**IMPRESSION:**\n1. Bilateral pneumonia — lower lobe predominant.\n\n**RECOMMENDATIONS:** Antibiotics; follow-up CXR in 4–6 weeks.",
+    "metadata": {"diagnosis": "pneumonia", "source": "sample"}
+  },
+  {
+    "id": "sample_002",
+    "findings": "cardiomegaly enlarged heart pulmonary congestion Kerley B lines bilateral effusions CHF",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Shortness of breath, leg swelling\n\n**FINDINGS:**\n- **Heart:** Cardiomegaly. CTR > 0.55.\n- **Lungs:** Bilateral pulmonary vascular congestion. Kerley B lines at bases.\n- **Pleura:** Small bilateral pleural effusions.\n\n**IMPRESSION:**\n1. Cardiomegaly with pulmonary venous hypertension consistent with CHF.\n\n**RECOMMENDATIONS:** Echocardiogram; cardiology referral; diuretic therapy.",
+    "metadata": {"diagnosis": "CHF", "source": "sample"}
+  },
+  {
+    "id": "sample_003",
+    "findings": "right pleural effusion blunted costophrenic angle left lung clear normal heart",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Right-sided chest pain\n\n**FINDINGS:**\n- **Lungs:** Right-sided pleural effusion. Left lung clear.\n- **Heart:** Normal.\n\n**IMPRESSION:**\n1. Moderate right pleural effusion.\n\n**RECOMMENDATIONS:** Thoracentesis; thoracic ultrasound.",
+    "metadata": {"diagnosis": "pleural_effusion", "source": "sample"}
+  },
+  {
+    "id": "sample_004",
+    "findings": "clear lungs no consolidation no effusion normal heart normal mediastinum no pneumothorax",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Routine screening\n\n**FINDINGS:**\n- **Lungs:** Clear bilaterally.\n- **Heart:** Normal size. CTR < 0.5.\n- **Pleura:** No effusion or pneumothorax.\n\n**IMPRESSION:**\n1. No acute cardiopulmonary abnormality. Normal chest radiograph.\n\n**RECOMMENDATIONS:** Routine follow-up.",
+    "metadata": {"diagnosis": "normal", "source": "sample"}
+  },
+  {
+    "id": "sample_005",
+    "findings": "right upper lobe spiculated mass lung cancer lymphadenopathy hilar",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Hemoptysis, weight loss\n\n**FINDINGS:**\n- **Lungs:** 3 cm spiculated mass right upper lobe. Right hilar lymphadenopathy.\n\n**IMPRESSION:**\n1. Right upper lobe spiculated mass — highly suspicious for malignancy.\n\n**RECOMMENDATIONS:** CT chest with contrast; PET scan; pulmonology referral.",
+    "metadata": {"diagnosis": "lung_mass", "source": "sample"}
+  },
+  {
+    "id": "sample_006",
+    "findings": "left pneumothorax tension tracheal deviation absent lung markings emergency",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Sudden onset dyspnea, hypotension\n\n**FINDINGS:**\n- **Lungs:** ⚠️ Absent markings left side. Tracheal deviation to right.\n- **Pleura:** Large left pneumothorax.\n\n**IMPRESSION:**\n1. ⚠️ TENSION PNEUMOTHORAX — MEDICAL EMERGENCY.\n\n**RECOMMENDATIONS:** Immediate needle decompression; chest tube.",
+    "metadata": {"diagnosis": "tension_pneumothorax", "source": "sample"}
+  },
+  {
+    "id": "sample_007",
+    "findings": "bilateral ground glass opacities interstitial infiltrates peripheral COVID viral pneumonia",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Fever, hypoxia, COVID exposure\n\n**FINDINGS:**\n- **Lungs:** Bilateral peripheral ground-glass opacities. Interstitial infiltrates.\n\n**IMPRESSION:**\n1. Pattern consistent with viral pneumonitis (COVID-19 or atypical pneumonia).\n\n**RECOMMENDATIONS:** RT-PCR; oxygen monitoring; CT chest.",
+    "metadata": {"diagnosis": "viral_pneumonitis", "source": "sample"}
+  },
+  {
+    "id": "sample_008",
+    "findings": "hyperinflated lungs flattened diaphragms barrel chest emphysema COPD increased AP diameter",
+    "report": "## CLINICAL REPORT\n\n**INDICATION:** Chronic dyspnea, smoking history\n\n**FINDINGS:**\n- **Lungs:** Hyperinflated. Flattened hemidiaphragms. Increased AP diameter.\n\n**IMPRESSION:**\n1. Radiographic features of emphysema/COPD.\n\n**RECOMMENDATIONS:** PFTs; pulmonology; smoking cessation.",
+    "metadata": {"diagnosis": "COPD_emphysema", "source": "sample"}
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "image_id": "fallback_001",
+    "report": "Bilateral lower lobe consolidation with air bronchograms. No pleural effusion. Normal cardiac silhouette. No pneumothorax. IMPRESSION: Bilateral pneumonia.",
+    "question": "Is there pleural effusion present?",
+    "answer": "No",
+    "category": "finding_detection"
+  },
+  {
+    "image_id": "fallback_001",
+    "report": "Bilateral lower lobe consolidation with air bronchograms. No pleural effusion. Normal cardiac silhouette. No pneumothorax. IMPRESSION: Bilateral pneumonia.",
+    "question": "How severe is the consolidation?",
+    "answer": "Bilateral",
+    "category": "severity"
+  },
+  {
+    "image_id": "fallback_001",
+    "report": "Bilateral lower lobe consolidation with air bronchograms. No pleural effusion. Normal cardiac silhouette. No pneumothorax. IMPRESSION: Bilateral pneumonia.",
+    "question": "What is the most likely diagnosis?",
+    "answer": "Bilateral pneumonia",
+    "category": "diagnosis"
+  },
+  {
+    "image_id": "fallback_001",
+    "report": "Bilateral lower lobe consolidation with air bronchograms. No pleural effusion. Normal cardiac silhouette. No pneumothorax. IMPRESSION: Bilateral pneumonia.",
+    "question": "Are the lungs normal?",
+    "answer": "No",
+    "category": "comparison"
+  },
+  {
+    "image_id": "fallback_001",
+    "report": "Bilateral lower lobe consolidation with air bronchograms. No pleural effusion. Normal cardiac silhouette. No pneumothorax. IMPRESSION: Bilateral pneumonia.",
+    "question": "What follow-up is recommended?",
+    "answer": "Follow-up chest X-ray to assess resolution of pneumonia",
+    "category": "recommendation"
+  },
+  {
+    "image_id": "fallback_002",
+    "report": "Cardiomegaly with CTR > 0.55. Bilateral pulmonary vascular congestion. Small bilateral pleural effusions. Kerley B lines noted. IMPRESSION: Congestive heart failure.",
+    "question": "Is there cardiomegaly present?",
+    "answer": "Yes",
+    "category": "finding_detection"
+  },
+  {
+    "image_id": "fallback_002",
+    "report": "Cardiomegaly with CTR > 0.55. Bilateral pulmonary vascular congestion. Small bilateral pleural effusions. Kerley B lines noted. IMPRESSION: Congestive heart failure.",
+    "question": "How severe is the cardiomegaly?",
+    "answer": "Severe, with CTR > 0.55",
+    "category": "severity"
+  },
+  {
+    "image_id": "fallback_002",
+    "report": "Cardiomegaly with CTR > 0.55. Bilateral pulmonary vascular congestion. Small bilateral pleural effusions. Kerley B lines noted. IMPRESSION: Congestive heart failure.",
+    "question": "What is the most likely diagnosis?",
+    "answer": "Congestive heart failure",
+    "category": "diagnosis"
+  },
+  {
+    "image_id": "fallback_002",
+    "report": "Cardiomegaly with CTR > 0.55. Bilateral pulmonary vascular congestion. Small bilateral pleural effusions. Kerley B lines noted. IMPRESSION: Congestive heart failure.",
+    "question": "Are the lungs normal?",
+    "answer": "No",
+    "category": "comparison"
+  },
+  {
+    "image_id": "fallback_002",
+    "report": "Cardiomegaly with CTR > 0.55. Bilateral pulmonary vascular congestion. Small bilateral pleural effusions. Kerley B lines noted. IMPRESSION: Congestive heart failure.",
+    "question": "What follow-up is recommended?",
+    "answer": "Not specified, but likely further cardiac evaluation and monitoring",
+    "category": "recommendation"
+  },
+  {
+    "image_id": "fallback_003",
+    "report": "Clear lung fields bilaterally. Normal cardiac silhouette. No pleural effusion. No pneumothorax. Normal mediastinum. IMPRESSION: No acute cardiopulmonary abnormality.",
+    "question": "Is there a pleural effusion present?",
+    "answer": "No",
+    "category": "finding_detection"
+  },
+  {
+    "image_id": "fallback_003",
+    "report": "Clear lung fields bilaterally. Normal cardiac silhouette. No pleural effusion. No pneumothorax. Normal mediastinum. IMPRESSION: No acute cardiopulmonary abnormality.",
+    "question": "How severe is the pneumothorax?",
+    "answer": "None",
+    "category": "severity"
+  },
+  {
+    "image_id": "fallback_003",
+    "report": "Clear lung fields bilaterally. Normal cardiac silhouette. No pleural effusion. No pneumothorax. Normal mediastinum. IMPRESSION: No acute cardiopulmonary abnormality.",
+    "question": "What is the most likely diagnosis?",
+    "answer": "No acute cardiopulmonary abnormality",
+    "category": "diagnosis"
+  },
+  {
+    "image_id": "fallback_003",
+    "report": "Clear lung fields bilaterally. Normal cardiac silhouette. No pleural effusion. No pneumothorax. Normal mediastinum. IMPRESSION: No acute cardiopulmonary abnormality.",
+    "question": "Are the lungs normal?",
+    "answer": "Yes",
+    "category": "comparison"
+  },
+  {
+    "image_id": "fallback_003",
+    "report": "Clear lung fields bilaterally. Normal cardiac silhouette. No pleural effusion. No pneumothorax. Normal mediastinum. IMPRESSION: No acute cardiopulmonary abnormality.",
+    "question": "What follow-up is recommended?",
+    "answer": "No follow-up mentioned",
+    "category": "recommendation"
+  },
+  {
+    "image_id": "fallback_004",
+    "report": "Right upper lobe 3 cm spiculated mass. Right hilar lymphadenopathy. No mediastinal widening. No pleural effusion. IMPRESSION: Suspicious for primary lung malignancy with nodal involvement.",
+    "question": "Is there a spiculated mass present?",
+    "answer": "Yes",
+    "category": "finding_detection"
+  },
+  {
+    "image_id": "fallback_004",
+    "report": "Right upper lobe 3 cm spiculated mass. Right hilar lymphadenopathy. No mediastinal widening. No pleural effusion. IMPRESSION: Suspicious for primary lung malignancy with nodal involvement.",
+    "question": "How severe is the lymphadenopathy?",
+    "answer": "Mild to moderate",
+    "category": "severity"
+  },
+  {
+    "image_id": "fallback_004",
+    "report": "Right upper lobe 3 cm spiculated mass. Right hilar lymphadenopathy. No mediastinal widening. No pleural effusion. IMPRESSION: Suspicious for primary lung malignancy with nodal involvement.",
+    "question": "What is the most likely diagnosis?",
+    "answer": "Primary lung malignancy",
+    "category": "diagnosis"
+  },
+  {
+    "image_id": "fallback_004",
+    "report": "Right upper lobe 3 cm spiculated mass. Right hilar lymphadenopathy. No mediastinal widening. No pleural effusion. IMPRESSION: Suspicious for primary lung malignancy with nodal involvement.",
+    "question": "Are the lungs normal?",
+    "answer": "No",
+    "category": "comparison"
+  },
+  {
+    "image_id": "fallback_004",
+    "report": "Right upper lobe 3 cm spiculated mass. Right hilar lymphadenopathy. No mediastinal widening. No pleural effusion. IMPRESSION: Suspicious for primary lung malignancy with nodal involvement.",
+    "question": "What follow-up is recommended?",
+    "answer": "Further imaging and/or biopsy for confirmation",
+    "category": "recommendation"
+  }
+]
